@@ -264,6 +264,51 @@
         "url": "https://youtube.com/shorts/Ky1oFr8rhmc",
         "quando": "2026-11-23T14:54:17Z"
       }
+    },
+    {
+      "chave": "2026-12-07/s1",
+      "data": "2026-12-08",
+      "turno": "noite",
+      "aprovado": false,
+      "tipo": "short",
+      "tema": "Dengue: regional de Londrina lidera casos no Paraná e dezembro terá chuva acima da média",
+      "video_url": "https://raw.githubusercontent.com/evandroverasted-code/doutoragenda-posts/main/semanas/2026-12-07/out/s1.mp4",
+      "titulo": "Dengue: Londrina lidera casos no Paraná. Chuva vem aí! | Londrina",
+      "descricao": "A regional de Londrina é a que mais tem casos confirmados de dengue no Paraná em 2026 (Sesa-PR), e o Simepar prevê dezembro com chuva acima da média.\n\n1️⃣ Chuva e calor: combinação que favorece o mosquito.\n2️⃣ Água parada: vire vasos, tampe caixas e limpe calhas. 10 minutos por semana.\n3️⃣ Febre alta, dor no corpo ou atrás dos olhos: procure um médico e não se automedique.\n\nConsulta com clínico geral e exames em Londrina, sem plano de saúde.\n\n📲 Agende pelo WhatsApp oficial do Doutor Agenda: https://wa.me/5543988297260\n(43) 98829-7260 · doutoragenda.com\n\nConteúdo informativo, não substitui consulta médica.\n\n#londrina #londrinando #parana #Shorts #londrinaofficial #londrinapr #cambe #arapongas #apucarana #dengue",
+      "tags": [
+        "Doutor Agenda",
+        "Londrina",
+        "dengue",
+        "dengue Londrina",
+        "Paraná",
+        "Aedes aegypti",
+        "clínico geral Londrina",
+        "sem plano de saúde"
+      ],
+      "fonte": "https://www.bandab.com.br/saude/dengue-parana-sesa-alerta-cidades-casos-2026/",
+      "publicado": null
+    },
+    {
+      "chave": "2026-12-07/s2",
+      "data": "2026-12-10",
+      "turno": "noite",
+      "aprovado": false,
+      "tipo": "short",
+      "tema": "Dezembro Vermelho: Brasil tem queda inédita em 40 anos de HIV, aids e mortes",
+      "video_url": "https://raw.githubusercontent.com/evandroverasted-code/doutoragenda-posts/main/semanas/2026-12-07/out/s2.mp4",
+      "titulo": "HIV caiu no Brasil pela 1ª vez em 40 anos. Faça o teste | Londrina",
+      "descricao": "Pela primeira vez em 40 anos, o Brasil registrou queda ao mesmo tempo em novos casos de HIV, casos de aids e mortes (Ministério da Saúde, 01/12/2026).\n\n1️⃣ A mortalidade por aids caiu 35% entre 2015 e 2025.\n2️⃣ Teste é cuidado: o teste de HIV é gratuito no SUS, nas UBS e nos CTA.\n3️⃣ Exames de rotina e conversa franca com o médico fazem parte do cuidado.\n\nConsulta com clínico geral e exames em Londrina, sem plano de saúde.\n\n📲 Agende pelo WhatsApp oficial do Doutor Agenda: https://wa.me/5543988297260\n(43) 98829-7260 · doutoragenda.com\n\nConteúdo informativo, não substitui consulta médica.\n\n#londrina #londrinando #parana #Shorts #londrinaofficial #londrinapr #cambe #arapongas #apucarana #dezembrovermelho",
+      "tags": [
+        "Doutor Agenda",
+        "Londrina",
+        "Dezembro Vermelho",
+        "HIV",
+        "teste de HIV",
+        "exames Londrina",
+        "sem plano de saúde"
+      ],
+      "fonte": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/pela-primeira-vez-em-40-anos-brasil-registra-queda-em-infeccoes-pelo-hiv-casos-de-aids-e-mortalidade",
+      "publicado": null
     }
   ],
   "canal_id": "UCl1tl8NrgfZqxif3YO_IpjQ",
