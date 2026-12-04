@@ -20,7 +20,7 @@ posts = [
 
 Nenhum sinal confirma nada sozinho: quem avalia é o dermatologista.
 
-Verão chegando ☀️ Protetor todo dia, chapéu e sombra nas horas de sol forte. E consulta com dermatologista em Londrina, sem plano de saúde.
+Verão chegando ☀️ Protetor todo dia, chapéu e sombra nas horas de sol forte. E consulta particular com dermatologista em Londrina, com preço justo.
 {WA}
 
 Mande para quem vive no sol sem protetor 🧡
@@ -33,7 +33,7 @@ Mande para quem vive no sol sem protetor 🧡
 ✅ VERDADE: dá para ter falta de ferro sem anemia. Quem avalia os exames é o médico
 ❌ MITO: tomar ferro por conta própria não faz mal. Sem orientação, pode atrasar o diagnóstico e causar efeitos indesejados
 
-Hemograma e ferritina em Londrina, sem plano de saúde, com até 50% de desconto*. Mande a foto do pedido médico e receba o orçamento grátis.
+Hemograma e ferritina em Londrina, nos melhores laboratórios particulares, com até 50% de desconto*. Mande a foto do pedido médico e receba o orçamento grátis.
 {WA}
 
 Salve e mande para quem já se identificou com a trend 📌
@@ -46,7 +46,7 @@ Salve e mande para quem já se identificou com a trend 📌
 2️⃣ Faça o teste: o teste rápido funciona melhor nos primeiros dias. Depois, o médico pode pedir o RT-PCR
 3️⃣ Piorou? Idosos e quem tem diabetes ou pressão alta: procure o médico
 
-Gripou e não melhora? Consulta com clínico geral e exames em Londrina, sem plano de saúde.
+Gripou e não melhora? Consulta particular com clínico geral e exames em Londrina, com preço justo.
 {WA}
 
 Mande para o grupo da família antes da ceia 💚

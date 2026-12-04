@@ -26,14 +26,14 @@ for i, (k, t, d) in enumerate(itens, start=2):
 {TAGL}<div class="pg" style="color:#00642B">{i}/6</div>
 <div class="card" style="top:190px"><div class="k" style="background:#FDEBDC;color:#B5560B">{k}</div><h3 style="font-size:{72 if len(t) < 18 else 58}px">{t}</h3><p style="font-size:34px">{d}</p></div>
 {mascot('masc_aponta','right:60px;bottom:130px;height:480px;transform:scaleX(-1)')}
-<div class="p" style="bottom:200px;top:auto;font-size:32px;color:#00642B;width:560px">Dermatologista sem plano?<br><b style="color:#009632;font-weight:800">Agende pelo WhatsApp</b></div>
+<div class="p" style="bottom:200px;top:auto;font-size:32px;color:#00642B;width:560px">Dermatologista com preço justo?<br><b style="color:#009632;font-weight:800">Agende pelo WhatsApp</b></div>
 {foot(INFO)}''', bg='l')
 page('p1_6', f'''<div class="ring" style="width:900px;height:900px;right:-330px;top:300px"></div>
 <div class="pg" style="color:#fff">6/6</div>
 <div class="h" style="top:150px;font-size:80px;width:760px">Verão chegando: <span>olhe a sua pele.</span></div>
-<div class="p" style="top:420px;font-size:34px;color:#fff;width:520px;font-weight:400">Protetor todo dia, chapéu e sombra nas horas de sol forte. E consulta com dermatologista em Londrina, <b style="color:#FFCD00">sem plano de saúde</b>.</div>
+<div class="p" style="top:420px;font-size:34px;color:#fff;width:520px;font-weight:400">Protetor todo dia, chapéu e sombra nas horas de sol forte. E consulta particular com dermatologista em Londrina, com <b style="color:#FFCD00">preço justo</b>.</div>
 {mascot('masc_joinha','right:-170px;bottom:130px;height:620px')}
-<div class="cta" style="bottom:200px">Agende pelo WhatsApp<small>dermatologista sem plano</small></div>{foot()}''')
+<div class="cta" style="bottom:200px">Agende pelo WhatsApp<small>dermatologista particular</small></div>{foot()}''')
 
 # ============ P2 — QUA 09 — Carrossel Mito ou verdade: "rosto de ferritina" (6) ============
 page('p2_1', f'''<div class="ring" style="width:900px;height:900px;right:-330px;top:300px"></div>
@@ -54,7 +54,7 @@ for i, (lab, cls, t, d) in enumerate(mv, start=2):
 {foot()}''', bg='l')
 page('p2_6', f'''<div class="ring" style="width:900px;height:900px;right:-330px;top:300px"></div>
 <div class="pg" style="color:#fff">6/6</div>
-<div class="h" style="top:150px;font-size:80px;width:760px">Hemograma e ferritina <span>sem plano de saúde.</span></div>
+<div class="h" style="top:150px;font-size:80px;width:760px">Hemograma e ferritina <span>com preço justo.</span></div>
 <div class="p" style="top:470px;font-size:34px;color:#fff;width:520px;font-weight:400">Em Londrina, com <b style="color:#FFCD00">até 50% de desconto*</b>. Mande o pedido médico no WhatsApp.</div>
 {mascot('masc_joinha','right:-170px;bottom:130px;height:620px')}
 <div class="cta" style="bottom:200px">Peça seu orçamento<small>grátis pelo WhatsApp</small></div>{foot()}''')
@@ -87,7 +87,7 @@ for i, (n, t, d, bg, im) in enumerate(passos):
 </div>''')
 b.append(f'''<div style="position:absolute;left:0;top:0;width:1080px;height:1920px;background:#E8F5E8;{scene(10.2,T,T,.3)}">
  <div style="position:absolute;left:80px;top:240px;color:#00642B;font-weight:900;font-size:104px;line-height:1;letter-spacing:-4px;{move(10.3,.6,T,'translateY(80px)')}">Gripou e<br><span style="color:#009632">não melhora?</span></div>
- <div style="position:absolute;left:80px;top:540px;width:600px;color:#00642B;font-weight:600;font-size:46px;line-height:1.3;{move(10.6,.6,T,'translateY(50px)')}">Consulta com clínico geral e exames em Londrina, sem plano.</div>
+ <div style="position:absolute;left:80px;top:540px;width:600px;color:#00642B;font-weight:600;font-size:46px;line-height:1.3;{move(10.6,.6,T,'translateY(50px)')}">Consulta particular e exames em Londrina, com preço justo.</div>
  <div style="position:absolute;left:80px;top:860px;background:#009632;color:#fff;font-weight:800;font-size:56px;padding:34px 56px;border-radius:80px;box-shadow:0 14px 0 #00642B;z-index:5;{move(10.9,.6,T,'scale(0)','scale(1)')}">Chame no WhatsApp</div>
  <div style="position:absolute;left:80px;top:1030px;color:#00642B;font-weight:600;font-size:40px;{scene(11.2,T,T)}">(43) 98829-7260 · link na bio</div>
  <img style="position:absolute;right:20px;bottom:220px;height:800px;{move(10.5,.7,T,'translateX(600px)')}" src="{A}/masc_celular.png">

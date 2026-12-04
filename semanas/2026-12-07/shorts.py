@@ -53,7 +53,7 @@ short('s1',
       [('1', 'Chuva e calor', 'O Simepar prevê dezembro com chuva acima da média.', 'l', 'masc_aponta'),
        ('2', 'Água parada', 'Vire vasos, tampe caixas e limpe calhas. 10 minutos por semana.', 'y', 'masc_folha'),
        ('3', 'Febre alta?', 'Dor no corpo ou atrás dos olhos: procure um médico e não se automedique.', 'g', 'masc_joinha')],
-      ('Febre e', 'dor no corpo?', 'Consulta com clínico geral e exames em Londrina, sem plano.'))
+      ('Febre e', 'dor no corpo?', 'Consulta particular e exames em Londrina, com preço justo.'))
 
 # ============ S2 — QUI 10/12 — Dezembro Vermelho: queda inédita de HIV e aids ============
 short('s2',
@@ -61,4 +61,4 @@ short('s2',
       [('1', 'Mortes -35%', 'A mortalidade por aids caiu 35% entre 2015 e 2025.', 'l', 'masc_aponta'),
        ('2', 'Teste é cuidado', 'O teste de HIV é gratuito no SUS, nas UBS e nos CTA.', 'y', 'masc_folha'),
        ('3', 'Rotina', 'Exames de rotina e conversa franca com o médico fazem parte.', 'g', 'masc_joinha')],
-      ('Cuidar de você', 'é rotina.', 'Consulta com clínico geral e exames em Londrina, sem plano.'))
+      ('Cuidar de você', 'é rotina.', 'Consulta particular e exames em Londrina, com preço justo.'))

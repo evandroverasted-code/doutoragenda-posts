@@ -31,7 +31,12 @@ Sempre: assuntos de saúde relevantes do momento, ligando a **agendar com um esp
 Mix na semana: pelo menos 1 de exames e 1 de consultas. IDs: `p1` (seg), `p2` (qua), `r3` (sex).
 
 ## 3. Regras de conteúdo (obrigatórias)
-- Público: pessoas sem plano de saúde em Londrina e região. Tom simples, acolhedor, direto.
+- **Posicionamento (desde 03/12/2026):** "atendimento particular de qualidade, com preço justo, agilidade e facilidade".
+  Público: ~90% mulheres de Londrina e região que querem bons profissionais sem burocracia. Tom acolhedor, seguro, direto.
+- Use: "atendimento particular de qualidade", "preço justo", "bons médicos, clínicas e laboratórios", "em poucos minutos pelo celular".
+- **Nunca** use: "SUS" (como argumento de venda), "sem plano" como mensagem principal, "quem nunca teve plano", "popular",
+  "barato", "preço acessível", "cabe no bolso". O motor avisa (⚠️) ao gerar se alguma dessas aparecer no texto da arte;
+  confira também as legendas. Dado de saúde pública com fonte (ex.: "teste gratuito no SUS") pode, sem tom de venda.
 - CTA único: WhatsApp oficial **(43) 98829-7260** / link da bio.
 - **Nunca** pedir para o cliente enviar código (ex.: "Envie o código ORG-…") na legenda nem na arte: desestimula o contato (decisão do Ted, 21/10/2026).
 - "até 50% de desconto*" só para **exames**, sempre com `*em relação ao preço particular de tabela.`
@@ -45,10 +50,17 @@ Mix na semana: pelo menos 1 de exames e 1 de consultas. IDs: `p1` (seg), `p2` (q
 
 ## 4. Arte (motor em `engine/`)
 - Copie `semanas/2026-10-19/build.py` e `captions.py` como modelo para `semanas/<segunda>/`.
-- Cores: #009632 verde · #FFCD00 amarelo · #00642B verde escuro · #B8D8B0 · #E8F5E8 · branco. Fonte Poppins.
-  Cor de campanha (rosa, azul) só em detalhe (tag), nunca no fundo.
-- Mascote (assets/): `masc_prancheta, masc_joinha, masc_apresenta, masc_celular, masc_aponta, masc_folha, mao_celular`.
-  Logo e mascote nunca distorcidos (só `height`). Sem ícones desenhados à mão.
+- **Identidade petróleo + blush** (60-30-10). Cores: petróleo #1F4E5A · petróleo profundo #163A43 · petróleo claro #2A6878 ·
+  blush #F1D6CF · blush claro #F8EAE5 · rosé #DFA190 (só com texto escuro ou como destaque em fundo petróleo) ·
+  terracota #A3553B (destaque em fundo claro) · off-white #F8F4F2 · grafite #26323A. Constantes em `engine/lib.py`.
+- Fontes: **Fraunces 500** nos títulos (classes `.h`, `.card h3`, `.num`) e **Poppins** no texto. Sem verde/amarelo:
+  o motor converte automaticamente qualquer cor antiga (`tema()`), mas escreva já com a paleta nova.
+  Fundos: `bg='g'` petróleo · `'l'` blush claro · `'y'` blush · `'w'` off-white · `'dg'` petróleo profundo.
+  Cor de campanha (laranja, rosa, azul) só em detalhe (tag), nunca no fundo.
+- **Sem mascote** (descontinuado em 03/12/2026). No lugar, use `marca(style)` (grafismo do símbolo "d", discreto) ou,
+  no máximo 1 arte por semana, `helo(style)` — foto da embaixadora Helô Sandoval com legenda. `mascot()` ainda existe só
+  para as semanas antigas renderizarem (vira o grafismo). Nunca espelhe o símbolo. Logo nunca distorcido (só `height`).
+  Rodapé: logo novo (`assets/logo.png`; versão clara `logo_claro.png` para fundo petróleo).
 - Feed 1080x1350 (`page()`), Reels 1080x1920 (`reel()` + `scene()`/`move()`), 10–13 s, sem música.
 - `python3 semanas/<data>/build.py && node engine/render.js semanas/<data>` → `out/*.png|mp4`.
 - Carrosséis: depois de renderizar, `python3 engine/carrossel_video.py semanas/<data>` → `out/<id>_fb.mp4`
@@ -67,7 +79,7 @@ Objetivo: **constância** no canal @doutoragenda. São vídeos próprios, separa
   (posts aprovados), só acrescente `shorts.py`, `out/s1.mp4`, `out/s2.mp4` e as fontes; não mexa no resto.
 - Pauta: assuntos de saúde **do momento no Brasil** (notícia da semana, alerta da Anvisa/Ministério, tema viral,
   campanha do mês), sempre trazidos para **quem mora em Londrina** (onde fazer, o que muda aqui) e fechando com
-  consulta/exames sem plano no WhatsApp. Não repetir o tema dos Reels da mesma semana. Fonte recente em `FONTES.md`.
+  consulta particular/exames com preço justo no WhatsApp. Não repetir o tema dos Reels da mesma semana. Fonte recente em `FONTES.md`.
 - Arte: `semanas/<segunda>/shorts.py` (modelo: `semanas/2026-10-26/shorts.py`), ids `s1` (terça) e `s2` (quinta),
   1080x1920, ~15 s: gancho com número/pergunta → 3 cenas → CTA. Render: `node engine/render.js semanas/<data> s`.
   Revise os frames como nos Reels.
