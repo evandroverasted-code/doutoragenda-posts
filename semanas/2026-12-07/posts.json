@@ -1,68 +1,76 @@
 {
- "semana": "2026-12-07",
- "status": "aprovado",
- "instagram_account_id": "17841410873155652",
- "facebook_page_id": "2018258928221781",
- "base_url": "https://raw.githubusercontent.com/evandroverasted-code/doutoragenda-posts/main/semanas/2026-12-07/out/",
- "turnos": {
-  "manha": "11:52",
-  "noite": "18:52"
- },
- "posts": [
-  {
-   "id": "p1",
-   "data": "2026-12-07",
-   "turno": "manha",
-   "tipo": "carrossel",
-   "tema": "Dezembro Laranja — 4 sinais do câncer de pele",
-   "arquivos": [
-    "p1_1.png",
-    "p1_2.png",
-    "p1_3.png",
-    "p1_4.png",
-    "p1_5.png",
-    "p1_6.png"
-   ],
-   "legenda": "O câncer de pele é o mais comum no Brasil, segundo o Inca 🧡 Dezembro Laranja é o mês de olhar para a pele. 4 sinais que merecem a avaliação de um dermatologista 👇\n\n🔎 Pinta que muda de tamanho, formato ou cor\n🩹 Ferida que não cicatriza depois de semanas\n🍂 Mancha áspera, que descama e volta\n🩸 Pinta ou caroço que sangra sem motivo\n\nNenhum sinal confirma nada sozinho: quem avalia é o dermatologista.\n\nVerão chegando ☀️ Protetor todo dia, chapéu e sombra nas horas de sol forte. E consulta particular com dermatologista em Londrina, com preço justo.\n📲 WhatsApp oficial: (43) 98829-7260, ou toque no link da bio\n\nMande para quem vive no sol sem protetor 🧡\nConteúdo informativo, não substitui consulta médica.\n\n#londrina #londrinapr #dermatologia #consultamedica #saudeemprimeirolugar",
-   "publicado": {
-    "instagram": null,
-    "facebook": null
-   }
+  "semana": "2026-12-07",
+  "status": "aprovado",
+  "instagram_account_id": "17841410873155652",
+  "facebook_page_id": "2018258928221781",
+  "base_url": "https://raw.githubusercontent.com/evandroverasted-code/doutoragenda-posts/main/semanas/2026-12-07/out/",
+  "turnos": {
+    "manha": "11:52",
+    "noite": "18:52"
   },
-  {
-   "id": "p2",
-   "data": "2026-12-09",
-   "turno": "manha",
-   "tipo": "carrossel",
-   "tema": "Mito ou verdade — \"rosto de ferritina\" e exames de ferro",
-   "arquivos": [
-    "p2_1.png",
-    "p2_2.png",
-    "p2_3.png",
-    "p2_4.png",
-    "p2_5.png",
-    "p2_6.png"
-   ],
-   "legenda": "\"Rosto de ferritina\": dá para ver falta de ferro no espelho? 🪞 A trend viralizou, mas os médicos alertam. 4 dúvidas 👇\n\n❌ MITO: olheira confirma falta de ferro. Olheiras, palidez e queda de cabelo têm muitas causas, como sono, estresse e até a luz da foto\n✅ VERDADE: a ferritina mede o estoque de ferro e pode baixar antes da hemoglobina\n✅ VERDADE: dá para ter falta de ferro sem anemia. Quem avalia os exames é o médico\n❌ MITO: tomar ferro por conta própria não faz mal. Sem orientação, pode atrasar o diagnóstico e causar efeitos indesejados\n\nHemograma e ferritina em Londrina, nos melhores laboratórios particulares, com até 50% de desconto*. Mande a foto do pedido médico e receba o orçamento grátis.\n📲 WhatsApp oficial: (43) 98829-7260, ou toque no link da bio\n\nSalve e mande para quem já se identificou com a trend 📌\nConteúdo informativo, não substitui consulta médica.\n*em relação ao preço particular de tabela.\n\n#londrina #londrinando #exames #exameslaboratoriais #laboratorioclinico",
-   "publicado": {
-    "instagram": null,
-    "facebook": null
-   }
-  },
-  {
-   "id": "r3",
-   "data": "2026-12-11",
-   "turno": "noite",
-   "tipo": "reels",
-   "tema": "Covid em alta antes das festas — consulta com clínico geral e exames",
-   "arquivos": [
-    "r3.mp4"
-   ],
-   "legenda": "Antes das festas: a Covid voltou a subir 🎄 Segundo infectologista da SBPC/ML, os casos mais que triplicaram em um mês 👇\n\n1️⃣ Com sintomas? Evite a festa. Se precisar sair, use máscara\n2️⃣ Faça o teste: o teste rápido funciona melhor nos primeiros dias. Depois, o médico pode pedir o RT-PCR\n3️⃣ Piorou? Idosos e quem tem diabetes ou pressão alta: procure o médico\n\nGripou e não melhora? Consulta particular com clínico geral e exames em Londrina, com preço justo.\n📲 WhatsApp oficial: (43) 98829-7260, ou toque no link da bio\n\nMande para o grupo da família antes da ceia 💚\nConteúdo informativo, não substitui consulta médica.\n\n#londrina #londrinaofficial #clinicamedica #consultamedica #saudepublica",
-   "publicado": {
-    "instagram": null,
-    "facebook": null
-   }
-  }
- ]
+  "posts": [
+    {
+      "id": "p1",
+      "data": "2026-12-07",
+      "turno": "manha",
+      "tipo": "carrossel",
+      "tema": "Dezembro Laranja — 4 sinais do câncer de pele",
+      "arquivos": [
+        "p1_1.png",
+        "p1_2.png",
+        "p1_3.png",
+        "p1_4.png",
+        "p1_5.png",
+        "p1_6.png"
+      ],
+      "legenda": "O câncer de pele é o mais comum no Brasil, segundo o Inca 🧡 Dezembro Laranja é o mês de olhar para a pele. 4 sinais que merecem a avaliação de um dermatologista 👇\n\n🔎 Pinta que muda de tamanho, formato ou cor\n🩹 Ferida que não cicatriza depois de semanas\n🍂 Mancha áspera, que descama e volta\n🩸 Pinta ou caroço que sangra sem motivo\n\nNenhum sinal confirma nada sozinho: quem avalia é o dermatologista.\n\nVerão chegando ☀️ Protetor todo dia, chapéu e sombra nas horas de sol forte. E consulta particular com dermatologista em Londrina, com preço justo.\n📲 WhatsApp oficial: (43) 98829-7260, ou toque no link da bio\n\nMande para quem vive no sol sem protetor 🧡\nConteúdo informativo, não substitui consulta médica.\n\n#londrina #londrinapr #dermatologia #consultamedica #saudeemprimeirolugar",
+      "publicado": {
+        "instagram": {
+          "ok": true,
+          "id": "18103441364418017",
+          "quando": "2026-12-07T11:53:55-03:00"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1999283604369413",
+          "quando": "2026-12-07T11:53:55-03:00"
+        }
+      }
+    },
+    {
+      "id": "p2",
+      "data": "2026-12-09",
+      "turno": "manha",
+      "tipo": "carrossel",
+      "tema": "Mito ou verdade — \"rosto de ferritina\" e exames de ferro",
+      "arquivos": [
+        "p2_1.png",
+        "p2_2.png",
+        "p2_3.png",
+        "p2_4.png",
+        "p2_5.png",
+        "p2_6.png"
+      ],
+      "legenda": "\"Rosto de ferritina\": dá para ver falta de ferro no espelho? 🪞 A trend viralizou, mas os médicos alertam. 4 dúvidas 👇\n\n❌ MITO: olheira confirma falta de ferro. Olheiras, palidez e queda de cabelo têm muitas causas, como sono, estresse e até a luz da foto\n✅ VERDADE: a ferritina mede o estoque de ferro e pode baixar antes da hemoglobina\n✅ VERDADE: dá para ter falta de ferro sem anemia. Quem avalia os exames é o médico\n❌ MITO: tomar ferro por conta própria não faz mal. Sem orientação, pode atrasar o diagnóstico e causar efeitos indesejados\n\nHemograma e ferritina em Londrina, nos melhores laboratórios particulares, com até 50% de desconto*. Mande a foto do pedido médico e receba o orçamento grátis.\n📲 WhatsApp oficial: (43) 98829-7260, ou toque no link da bio\n\nSalve e mande para quem já se identificou com a trend 📌\nConteúdo informativo, não substitui consulta médica.\n*em relação ao preço particular de tabela.\n\n#londrina #londrinando #exames #exameslaboratoriais #laboratorioclinico",
+      "publicado": {
+        "instagram": null,
+        "facebook": null
+      }
+    },
+    {
+      "id": "r3",
+      "data": "2026-12-11",
+      "turno": "noite",
+      "tipo": "reels",
+      "tema": "Covid em alta antes das festas — consulta com clínico geral e exames",
+      "arquivos": [
+        "r3.mp4"
+      ],
+      "legenda": "Antes das festas: a Covid voltou a subir 🎄 Segundo infectologista da SBPC/ML, os casos mais que triplicaram em um mês 👇\n\n1️⃣ Com sintomas? Evite a festa. Se precisar sair, use máscara\n2️⃣ Faça o teste: o teste rápido funciona melhor nos primeiros dias. Depois, o médico pode pedir o RT-PCR\n3️⃣ Piorou? Idosos e quem tem diabetes ou pressão alta: procure o médico\n\nGripou e não melhora? Consulta particular com clínico geral e exames em Londrina, com preço justo.\n📲 WhatsApp oficial: (43) 98829-7260, ou toque no link da bio\n\nMande para o grupo da família antes da ceia 💚\nConteúdo informativo, não substitui consulta médica.\n\n#londrina #londrinaofficial #clinicamedica #consultamedica #saudepublica",
+      "publicado": {
+        "instagram": null,
+        "facebook": null
+      }
+    }
+  ]
 }
