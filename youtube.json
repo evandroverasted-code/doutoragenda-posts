@@ -286,7 +286,12 @@
         "sem plano de saúde"
       ],
       "fonte": "https://www.bandab.com.br/saude/dengue-parana-sesa-alerta-cidades-casos-2026/",
-      "publicado": null
+      "publicado": {
+        "ok": true,
+        "id": "zCo-Zqpnb4g",
+        "url": "https://youtube.com/shorts/zCo-Zqpnb4g",
+        "quando": "2026-12-08T21:53:05Z"
+      }
     },
     {
       "chave": "2026-12-07/s2",
