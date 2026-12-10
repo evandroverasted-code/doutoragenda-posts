@@ -313,7 +313,12 @@
         "sem plano de saúde"
       ],
       "fonte": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/pela-primeira-vez-em-40-anos-brasil-registra-queda-em-infeccoes-pelo-hiv-casos-de-aids-e-mortalidade",
-      "publicado": null
+      "publicado": {
+        "ok": true,
+        "id": "Z-blTZQ_XmI",
+        "url": "https://youtube.com/shorts/Z-blTZQ_XmI",
+        "quando": "2026-12-10T21:53:12Z"
+      }
     },
     {
       "chave": "2026-12-14/s1",
