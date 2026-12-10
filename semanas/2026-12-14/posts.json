@@ -1,0 +1,69 @@
+{
+ "semana": "2026-12-14",
+ "status": "pendente",
+ "instagram_account_id": "17841410873155652",
+ "facebook_page_id": "2018258928221781",
+ "base_url": "https://raw.githubusercontent.com/evandroverasted-code/doutoragenda-posts/main/semanas/2026-12-14/out/",
+ "turnos": {
+  "manha": "11:52",
+  "noite": "18:52"
+ },
+ "posts": [
+  {
+   "id": "p1",
+   "data": "2026-12-14",
+   "turno": "manha",
+   "tipo": "carrossel",
+   "tema": "Verão em Londrina — 5 sinais de alerta no calor",
+   "arquivos": [
+    "p1_1.png",
+    "p1_2.png",
+    "p1_3.png",
+    "p1_4.png",
+    "p1_5.png",
+    "p1_6.png",
+    "p1_7.png"
+   ],
+   "legenda": "O calor forte está chegando ☀️ O Simepar prevê a segunda quinzena de dezembro mais quente e com mais sol no Paraná. Os sinais de que o corpo não está dando conta, segundo o Ministério da Saúde 👇\n\n😵 Tontura e fraqueza\n🤕 Dor de cabeça e náusea\n💦 Suor demais e cãibras\n🚨 Confusão ou desmaio: é emergência, ligue 192 (Samu)\n\nMais cuidado com idosos, crianças, gestantes e quem tem diabetes, problemas no coração ou nos rins.\n\nÁgua ao longo do dia, roupa leve e sol forte só fora do horário de pico. Tem pressão alta, diabetes ou toma remédio contínuo? Converse com o seu médico sobre o verão. Consulta particular com clínico geral e especialistas em Londrina, com preço justo, em poucos minutos pelo celular.\n📲 WhatsApp oficial: (43) 98829-7260, ou toque no link da bio\n\nMande para quem vai passar o fim de ano no sol 🧡\nConteúdo informativo, não substitui consulta médica.\n\n#londrina #londrinapr #clinicamedica #saudeemprimeirolugar #saudeebemestar",
+   "publicado": {
+    "instagram": null,
+    "facebook": null
+   }
+  },
+  {
+   "id": "p2",
+   "data": "2026-12-16",
+   "turno": "manha",
+   "tipo": "carrossel",
+   "tema": "Mito ou verdade — check-up de fim de ano",
+   "arquivos": [
+    "p2_1.png",
+    "p2_2.png",
+    "p2_3.png",
+    "p2_4.png",
+    "p2_5.png",
+    "p2_6.png"
+   ],
+   "legenda": "Check-up de fim de ano: 4 dúvidas antes de fechar 2026 🩺👇\n\n❌ MITO: todo mundo faz os mesmos exames. Quem define é o médico, pela sua idade, histórico e hábitos\n✅ VERDADE: alguns exames aparecem muito. Hemograma, glicemia, colesterol, triglicerídeos e tireoide costumam entrar no check-up\n❌ MITO: se estou bem, não preciso. Colesterol alto e glicose alterada muitas vezes não dão sintomas no começo\n✅ VERDADE: dá para comparar antes. Com o pedido médico em mãos, você vê o valor dos exames antes de decidir\n\nExames nos melhores laboratórios particulares de Londrina, com até 50% de desconto*. Mande a foto do pedido médico e receba o orçamento grátis. Ainda não tem o pedido? Agende uma consulta particular com preço justo.\n📲 WhatsApp oficial: (43) 98829-7260, ou toque no link da bio\n\nSalve para não esquecer antes das férias 📌\nConteúdo informativo, não substitui consulta médica.\n*em relação ao preço particular de tabela.\n\n#londrina #londrinando #checkup #exameslaboratoriais #examesderotina",
+   "publicado": {
+    "instagram": null,
+    "facebook": null
+   }
+  },
+  {
+   "id": "r3",
+   "data": "2026-12-18",
+   "turno": "noite",
+   "tipo": "reels",
+   "tema": "Anvisa aprova a 1ª caneta emagrecedora feita no Brasil — 3 cuidados + endocrinologista",
+   "arquivos": [
+    "r3.mp4"
+   ],
+   "legenda": "A Anvisa aprovou, em 07/12, a primeira caneta para emagrecer fabricada no Brasil 💉 Antes de pensar nela, 3 cuidados 👇\n\n1️⃣ Não é para todo mundo: quem indica é o médico, depois de avaliar você\n2️⃣ Só com receita: desde 2025, a farmácia retém a receita dessas canetas\n3️⃣ Com acompanhamento: consultas, exames, alimentação e atividade física\n\nNada de usar por conta própria ou por indicação de amiga 🙅‍♀️\n\nQuer emagrecer com segurança? Consulta particular com endocrinologista e exames em Londrina, com preço justo.\n📲 WhatsApp oficial: (43) 98829-7260, ou toque no link da bio\n\nMande para aquela amiga que já perguntou da caneta 💬\nConteúdo informativo, não substitui consulta médica.\n\n#londrina #londrinaofficial #endocrinologia #emagrecimentocomsaude #consultamedica",
+   "publicado": {
+    "instagram": null,
+    "facebook": null
+   }
+  }
+ ]
+}
