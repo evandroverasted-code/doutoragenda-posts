@@ -76,8 +76,16 @@
       ],
       "legenda": "Antes das festas: a Covid voltou a subir 🎄 Segundo infectologista da SBPC/ML, os casos mais que triplicaram em um mês 👇\n\n1️⃣ Com sintomas? Evite a festa. Se precisar sair, use máscara\n2️⃣ Faça o teste: o teste rápido funciona melhor nos primeiros dias. Depois, o médico pode pedir o RT-PCR\n3️⃣ Piorou? Idosos e quem tem diabetes ou pressão alta: procure o médico\n\nGripou e não melhora? Consulta particular com clínico geral e exames em Londrina, com preço justo.\n📲 WhatsApp oficial: (43) 98829-7260, ou toque no link da bio\n\nMande para o grupo da família antes da ceia 💚\nConteúdo informativo, não substitui consulta médica.\n\n#londrina #londrinaofficial #clinicamedica #consultamedica #saudepublica",
       "publicado": {
-        "instagram": null,
-        "facebook": null
+        "instagram": {
+          "ok": false,
+          "erro": "2 tentativas retornaram 'Video is still processing' (Zapier). Pode ter saído mesmo assim — conferir no perfil antes de publicar manualmente.",
+          "quando": "2026-12-11T18:58:00-03:00"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "2531397334019561",
+          "quando": "2026-12-11T18:58:00-03:00"
+        }
       }
     }
   ]
