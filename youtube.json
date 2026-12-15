@@ -340,7 +340,12 @@
         "consulta particular"
       ],
       "fonte": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/12/10/casos-mpox-dobram-brasil-2026-saude",
-      "publicado": null
+      "publicado": {
+        "ok": true,
+        "id": "KBFe4UVaNCg",
+        "url": "https://youtube.com/shorts/KBFe4UVaNCg",
+        "quando": "2026-12-15T18:53:05-03:00"
+      }
     },
     {
       "chave": "2026-12-14/s2",
