@@ -367,7 +367,12 @@
         "consulta particular"
       ],
       "fonte": "https://maringapost.com.br/2026/12/04/covid-19-avanca-no-parana-e-em-outros-nove-estados-aponta-fiocruz/",
-      "publicado": null
+      "publicado": {
+        "ok": true,
+        "id": "0UWlWLd_5C8",
+        "url": "https://youtube.com/shorts/0UWlWLd_5C8",
+        "quando": "2026-12-17T18:53:42-03:00"
+      }
     },
     {
       "chave": "2026-12-21/s1",
