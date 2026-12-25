@@ -421,7 +421,11 @@
         "consulta particular"
       ],
       "fonte": "https://www.paranapraia.com.br/index.php/2026/12/15/com-influencia-do-el-nino-saude-alerta-para-prevencao-e-sintomas-da-leptospirose/",
-      "publicado": {"ok": false, "erro": "Zapier youtube_upload_video: 429 Too Many Requests (2 tentativas, 24/12 ~18:55)", "quando": "2026-12-24T18:56:00-03:00"}
+      "publicado": {
+        "ok": false,
+        "erro": "Zapier youtube_upload_video: 429 Too Many Requests (2 tentativas, 24/12 ~18:55)",
+        "quando": "2026-12-24T18:56:00-03:00"
+      }
     },
     {
       "chave": "2026-12-28/s1",
