@@ -1,85 +1,94 @@
 {
- "semana": "2026-12-21",
- "status": "aprovado",
- "instagram_account_id": "17841410873155652",
- "facebook_page_id": "2018258928221781",
- "base_url": "https://raw.githubusercontent.com/evandroverasted-code/doutoragenda-posts/main/semanas/2026-12-21/out/",
- "turnos": {
-  "manha": "11:52",
-  "noite": "18:52"
- },
- "posts": [
-  {
-   "id": "p1",
-   "data": "2026-12-21",
-   "turno": "manha",
-   "tipo": "carrossel",
-   "tema": "Ceia de Natal — 5 cuidados com a comida (intoxicação alimentar)",
-   "arquivos": [
-    "p1_1.png",
-    "p1_2.png",
-    "p1_3.png",
-    "p1_4.png",
-    "p1_5.png",
-    "p1_6.png",
-    "p1_7.png"
-   ],
-   "legenda": "Ceia de Natal no calor de Londrina? 5 cuidados para a comida não estragar a festa 🎄👇\n\n⏱️ No máximo 2 horas fora da geladeira: salpicão, maionese, carnes e doces com creme. Em dia muito quente, só 1 hora\n❄️ Descongele na geladeira, nunca sobre a pia ou a bancada\n🍗 Não lave o frango: os respingos espalham bactérias. O que protege é cozinhar bem, até o centro\n🥡 Sobras em potes rasos, direto para a geladeira. Ficou tempo demais fora? Reaquecer não resolve: descarte\n🚨 Procure um médico se tiver sangue nas fezes, febre alta, dor forte na barriga ou vômitos que não param\n\nCrianças pequenas, idosos e gestantes precisam de atenção redobrada. Passou mal e não melhora? Evite remédio por conta própria. Consulta particular com clínico geral e especialistas em Londrina, com preço justo, em poucos minutos pelo celular.\n📲 WhatsApp oficial: (43) 98829-7260, ou toque no link da bio\n\nMande para quem vai preparar a ceia este ano 🧡\nConteúdo informativo, não substitui consulta médica.\n\n#londrina #londrinaofficial #saudeemprimeirolugar #consultamedica #saudeebemestar",
-   "publicado": {
-    "instagram": {
-     "ok": true,
-     "id": "18084151223760118",
-     "quando": "2026-12-21T11:53:22-03:00"
-    },
-    "facebook": {
-     "ok": true,
-     "id": "3458276251031967",
-     "quando": "2026-12-21T11:53:22-03:00"
-    }
-   }
+  "semana": "2026-12-21",
+  "status": "aprovado",
+  "instagram_account_id": "17841410873155652",
+  "facebook_page_id": "2018258928221781",
+  "base_url": "https://raw.githubusercontent.com/evandroverasted-code/doutoragenda-posts/main/semanas/2026-12-21/out/",
+  "turnos": {
+    "manha": "11:52",
+    "noite": "18:52"
   },
-  {
-   "id": "p2",
-   "data": "2026-12-23",
-   "turno": "manha",
-   "tipo": "carrossel",
-   "tema": "Mito ou verdade — festas, álcool e exames de sangue",
-   "arquivos": [
-    "p2_1.png",
-    "p2_2.png",
-    "p2_3.png",
-    "p2_4.png",
-    "p2_5.png",
-    "p2_6.png"
-   ],
-   "legenda": "Vai fazer exames de sangue no começo do ano? 4 dúvidas depois das festas 🥂👇\n\n❌ MITO: um brinde não muda nada. O álcool pode alterar triglicerídeos, colesterol e glicose. Muitos laboratórios pedem até 72 horas sem beber antes do exame\n✅ VERDADE: a rotina conta. Para o exame mostrar o seu dia a dia, mantenha a alimentação de sempre nos dias antes\n❌ MITO: todo exame pede 12 horas de jejum. O preparo muda de exame para exame: siga a orientação do laboratório\n✅ VERDADE: dá para se organizar já. Mande a foto do pedido médico agora e faça os exames com calma depois das festas\n\nExames nos melhores laboratórios particulares de Londrina, com até 50% de desconto*. Orçamento grátis pelo WhatsApp. Ainda não tem o pedido? Agende uma consulta particular com preço justo.\n📲 WhatsApp oficial: (43) 98829-7260, ou toque no link da bio\n\nSalve para lembrar em janeiro 📌\nConteúdo informativo, não substitui consulta médica.\n*em relação ao preço particular de tabela.\n\n#londrina #londrinapr #exames #exameslaboratoriais #laboratorioclinico",
-   "publicado": {
-    "instagram": {
-     "ok": true,
-     "id": "17981758323179091",
-     "quando": "2026-12-23T11:53:48-03:00"
+  "posts": [
+    {
+      "id": "p1",
+      "data": "2026-12-21",
+      "turno": "manha",
+      "tipo": "carrossel",
+      "tema": "Ceia de Natal — 5 cuidados com a comida (intoxicação alimentar)",
+      "arquivos": [
+        "p1_1.png",
+        "p1_2.png",
+        "p1_3.png",
+        "p1_4.png",
+        "p1_5.png",
+        "p1_6.png",
+        "p1_7.png"
+      ],
+      "legenda": "Ceia de Natal no calor de Londrina? 5 cuidados para a comida não estragar a festa 🎄👇\n\n⏱️ No máximo 2 horas fora da geladeira: salpicão, maionese, carnes e doces com creme. Em dia muito quente, só 1 hora\n❄️ Descongele na geladeira, nunca sobre a pia ou a bancada\n🍗 Não lave o frango: os respingos espalham bactérias. O que protege é cozinhar bem, até o centro\n🥡 Sobras em potes rasos, direto para a geladeira. Ficou tempo demais fora? Reaquecer não resolve: descarte\n🚨 Procure um médico se tiver sangue nas fezes, febre alta, dor forte na barriga ou vômitos que não param\n\nCrianças pequenas, idosos e gestantes precisam de atenção redobrada. Passou mal e não melhora? Evite remédio por conta própria. Consulta particular com clínico geral e especialistas em Londrina, com preço justo, em poucos minutos pelo celular.\n📲 WhatsApp oficial: (43) 98829-7260, ou toque no link da bio\n\nMande para quem vai preparar a ceia este ano 🧡\nConteúdo informativo, não substitui consulta médica.\n\n#londrina #londrinaofficial #saudeemprimeirolugar #consultamedica #saudeebemestar",
+      "publicado": {
+        "instagram": {
+          "ok": true,
+          "id": "18084151223760118",
+          "quando": "2026-12-21T11:53:22-03:00"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "3458276251031967",
+          "quando": "2026-12-21T11:53:22-03:00"
+        }
+      }
     },
-    "facebook": {
-     "ok": true,
-     "id": "4615062135433356",
-     "quando": "2026-12-23T11:53:48-03:00"
+    {
+      "id": "p2",
+      "data": "2026-12-23",
+      "turno": "manha",
+      "tipo": "carrossel",
+      "tema": "Mito ou verdade — festas, álcool e exames de sangue",
+      "arquivos": [
+        "p2_1.png",
+        "p2_2.png",
+        "p2_3.png",
+        "p2_4.png",
+        "p2_5.png",
+        "p2_6.png"
+      ],
+      "legenda": "Vai fazer exames de sangue no começo do ano? 4 dúvidas depois das festas 🥂👇\n\n❌ MITO: um brinde não muda nada. O álcool pode alterar triglicerídeos, colesterol e glicose. Muitos laboratórios pedem até 72 horas sem beber antes do exame\n✅ VERDADE: a rotina conta. Para o exame mostrar o seu dia a dia, mantenha a alimentação de sempre nos dias antes\n❌ MITO: todo exame pede 12 horas de jejum. O preparo muda de exame para exame: siga a orientação do laboratório\n✅ VERDADE: dá para se organizar já. Mande a foto do pedido médico agora e faça os exames com calma depois das festas\n\nExames nos melhores laboratórios particulares de Londrina, com até 50% de desconto*. Orçamento grátis pelo WhatsApp. Ainda não tem o pedido? Agende uma consulta particular com preço justo.\n📲 WhatsApp oficial: (43) 98829-7260, ou toque no link da bio\n\nSalve para lembrar em janeiro 📌\nConteúdo informativo, não substitui consulta médica.\n*em relação ao preço particular de tabela.\n\n#londrina #londrinapr #exames #exameslaboratoriais #laboratorioclinico",
+      "publicado": {
+        "instagram": {
+          "ok": true,
+          "id": "17981758323179091",
+          "quando": "2026-12-23T11:53:48-03:00"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "4615062135433356",
+          "quando": "2026-12-23T11:53:48-03:00"
+        }
+      }
+    },
+    {
+      "id": "r3",
+      "data": "2026-12-25",
+      "turno": "noite",
+      "tipo": "reels",
+      "tema": "Anvisa proíbe toxina botulínica falsificada e preenchedor sem registro — 3 cuidados + dermatologista",
+      "arquivos": [
+        "r3.mp4"
+      ],
+      "legenda": "Alerta da Anvisa ⚠️ Em 14/12, a Anvisa mandou apreender lotes falsificados de uma toxina botulínica e um ácido hialurônico injetável sem registro. Antes de qualquer procedimento estético, 3 cuidados 👇\n\n1️⃣ Avaliação antes: converse com um médico, como o dermatologista, antes de aplicar\n2️⃣ Produto registrado: peça para ver a embalagem e confira o registro na Anvisa\n3️⃣ Preço bom demais? Promoção muito abaixo do normal é sinal de alerta\n\nSua pele merece segurança 💆‍♀️ Consulta particular com dermatologista em Londrina, com preço justo, em poucos minutos pelo celular.\n📲 WhatsApp oficial: (43) 98829-7260, ou toque no link da bio\n\nMande para aquela amiga que vai fazer procedimento nas férias 💬\nConteúdo informativo, não substitui consulta médica.\n\n#londrina #londrinando #dermatologia #consultamedica #saudedamulher",
+      "publicado": {
+        "instagram": {
+          "ok": true,
+          "id": "17915319099597620",
+          "quando": "2026-12-25T18:56:53-03:00",
+          "obs": "1ª tentativa retornou \"Video is still processing\"; 2ª tentativa publicou."
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1955260822023990",
+          "quando": "2026-12-25T18:56:53-03:00"
+        }
+      }
     }
-   }
-  },
-  {
-   "id": "r3",
-   "data": "2026-12-25",
-   "turno": "noite",
-   "tipo": "reels",
-   "tema": "Anvisa proíbe toxina botulínica falsificada e preenchedor sem registro — 3 cuidados + dermatologista",
-   "arquivos": [
-    "r3.mp4"
-   ],
-   "legenda": "Alerta da Anvisa ⚠️ Em 14/12, a Anvisa mandou apreender lotes falsificados de uma toxina botulínica e um ácido hialurônico injetável sem registro. Antes de qualquer procedimento estético, 3 cuidados 👇\n\n1️⃣ Avaliação antes: converse com um médico, como o dermatologista, antes de aplicar\n2️⃣ Produto registrado: peça para ver a embalagem e confira o registro na Anvisa\n3️⃣ Preço bom demais? Promoção muito abaixo do normal é sinal de alerta\n\nSua pele merece segurança 💆‍♀️ Consulta particular com dermatologista em Londrina, com preço justo, em poucos minutos pelo celular.\n📲 WhatsApp oficial: (43) 98829-7260, ou toque no link da bio\n\nMande para aquela amiga que vai fazer procedimento nas férias 💬\nConteúdo informativo, não substitui consulta médica.\n\n#londrina #londrinando #dermatologia #consultamedica #saudedamulher",
-   "publicado": {
-    "instagram": null,
-    "facebook": null
-   }
-  }
- ]
+  ]
 }
