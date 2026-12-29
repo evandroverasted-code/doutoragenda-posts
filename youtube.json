@@ -447,7 +447,12 @@
         "consulta particular"
       ],
       "fonte": "https://portalverdade.com.br/londrina-soma-13-mil-notificacoes-de-escorpioes-em-2026-veja-cuidados/",
-      "publicado": null
+      "publicado": {
+        "ok": true,
+        "id": "YRTxuGvU0nY",
+        "url": "https://youtube.com/shorts/YRTxuGvU0nY",
+        "quando": "2026-12-29T18:55:00-03:00"
+      }
     },
     {
       "chave": "2026-12-28/s2",
