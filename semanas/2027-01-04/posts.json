@@ -1,0 +1,69 @@
+{
+ "semana": "2027-01-04",
+ "status": "pendente",
+ "instagram_account_id": "17841410873155652",
+ "facebook_page_id": "2018258928221781",
+ "base_url": "https://raw.githubusercontent.com/evandroverasted-code/doutoragenda-posts/main/semanas/2027-01-04/out/",
+ "turnos": {
+  "manha": "11:52",
+  "noite": "18:52"
+ },
+ "posts": [
+  {
+   "id": "p1",
+   "data": "2027-01-04",
+   "turno": "manha",
+   "tipo": "carrossel",
+   "tema": "Diarreia no verão — 5 cuidados (Sesa: 85 surtos no PR em 2026, norovírus lidera)",
+   "arquivos": [
+    "p1_1.png",
+    "p1_2.png",
+    "p1_3.png",
+    "p1_4.png",
+    "p1_5.png",
+    "p1_6.png",
+    "p1_7.png"
+   ],
+   "legenda": "Calor, comida fora da geladeira e água de procedência duvidosa: o verão é a época da diarreia ☀️ O Paraná teve 85 surtos de doenças diarreicas em 2026, e mais da metade dos casos veio nos meses mais quentes, segundo a Secretaria da Saúde (Sesa). O norovírus é o vírus mais encontrado. 5 cuidados que evitam 👇\n\n🧼 Mãos lavadas: antes de comer e de cozinhar, depois do banheiro e da troca de fraldas\n🧊 Comida na geladeira: fria abaixo de 5 °C, quente acima de 60 °C. Nada de prato parado no calor\n🍽️ Cozinha limpa: higienize bancadas, tábuas e utensílios e proteja a comida de insetos\n💧 Água de confiança: tratada, em vasilha limpa e tampada. Em viagem, atenção à água do destino\n🏊 Banho só em água própria: rio, lago ou piscina sem cuidado podem transmitir vírus\n\nNão melhorou? Febre, sangue nas fezes, boca seca, pouco xixi ou diarreia que não passa pedem avaliação médica. Crianças e idosos, atenção redobrada. Consulta particular com clínico geral em Londrina, com preço justo, em poucos minutos pelo celular.\n📲 WhatsApp oficial: (43) 98829-7260, ou toque no link da bio\n\nSalve e mande para quem vai viajar nas férias 🧳\nConteúdo informativo, não substitui consulta médica.\n\n#londrina #londrinapr #saudepublica #clinicamedica #saudeebemestar",
+   "publicado": {
+    "instagram": null,
+    "facebook": null
+   }
+  },
+  {
+   "id": "p2",
+   "data": "2027-01-06",
+   "turno": "manha",
+   "tipo": "carrossel",
+   "tema": "Mito ou verdade — vitamina D (sol, excesso, suplemento, grupos de risco — SBEM/SBPC)",
+   "arquivos": [
+    "p2_1.png",
+    "p2_2.png",
+    "p2_3.png",
+    "p2_4.png",
+    "p2_5.png",
+    "p2_6.png"
+   ],
+   "legenda": "Vitamina D: 4 dúvidas de verão ☀️👇 Respostas com base no posicionamento das sociedades brasileiras de endocrinologia (SBEM) e de patologia clínica (SBPC/ML).\n\n✅ VERDADE: o sol é a principal fonte. Para a maioria das pessoas, a vitamina D vem da pele exposta ao sol; a alimentação contribui menos. E não esqueça o protetor solar nos horários de sol forte\n❌ MITO: quanto mais alta, melhor. Acima de 60 ng/mL não há benefício comprovado, e o excesso pode fazer mal\n❌ MITO: todo mundo precisa de suplemento. Sem deficiência, não há benefício evidente. Quem indica suplemento é o médico\n✅ VERDADE: alguns grupos pedem mais atenção. Idosos, gestantes, quem fez cirurgia bariátrica ou tem osteoporose: converse com o médico sobre o exame\n\nO médico pediu o exame de vitamina D ou outros exames? Faça nos melhores laboratórios particulares de Londrina, com até 50% de desconto*. Orçamento grátis pelo WhatsApp: é só mandar a foto do pedido. Precisa de consulta? Especialistas com preço justo.\n📲 WhatsApp oficial: (43) 98829-7260, ou toque no link da bio\n\nConteúdo informativo, não substitui consulta médica.\n*em relação ao preço particular de tabela.\n\n#londrina #londrinando #exames #exameslaboratoriais #endocrinologia",
+   "publicado": {
+    "instagram": null,
+    "facebook": null
+   }
+  },
+  {
+   "id": "r3",
+   "data": "2027-01-08",
+   "turno": "noite",
+   "tipo": "reels",
+   "tema": "Suplemento do TikTok? 3 checagens antes de tomar (Anvisa: ashwagandha proibida; recolhimento de suplementos)",
+   "arquivos": [
+    "r3.mp4"
+   ],
+   "legenda": "Viu um suplemento “milagroso” no TikTok? 👀 Cuidado: o da moda pode ser proibido. 3 checagens antes de tomar qualquer um 👇\n\n1️⃣ É permitido? A ashwagandha, famosa nas redes, é proibida no Brasil: não tem registro e não está na lista de ingredientes autorizados, segundo a Anvisa\n2️⃣ Confira o rótulo: fabricante, CNPJ e registro. Em dezembro, a Anvisa mandou recolher suplementos de uma fábrica por falhas graves na produção\n3️⃣ Fale com o médico: nem todo mundo precisa de suplemento, e quem avalia é um profissional de saúde\n\nNa dúvida, pergunte ao médico antes de comprar. Consulta particular com especialistas em Londrina, com preço justo, em poucos minutos pelo celular.\n📲 WhatsApp oficial: (43) 98829-7260, ou toque no link da bio\n\nMande para aquela amiga que compra tudo o que vê nas redes 😉\nConteúdo informativo, não substitui consulta médica.\n\n#londrina #londrinaofficial #consultamedica #saudeemprimeirolugar #medicina",
+   "publicado": {
+    "instagram": null,
+    "facebook": null
+   }
+  }
+ ]
+}
