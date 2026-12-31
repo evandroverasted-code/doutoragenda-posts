@@ -474,7 +474,12 @@
         "consulta particular"
       ],
       "fonte": "https://olhardigital.com.br/curiosidades/2026/12/09/cirurgioes-de-mao-alertam-que-fogos-de-artificio-levam-em-media-um-brasileiro-por-dia-a-internacao-pelo-sus-e-explicam-por-que-nunca-se-deve-segurar-o-rojao-na-mao/",
-      "publicado": null
+      "publicado": {
+        "ok": true,
+        "id": "MnpWY8sTVAo",
+        "url": "https://youtube.com/shorts/MnpWY8sTVAo",
+        "quando": "2026-12-31T18:55:00-03:00"
+      }
     },
     {
       "chave": "2027-01-04/s1",
