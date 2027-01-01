@@ -77,8 +77,16 @@
       ],
       "legenda": "Feliz 2027! 🥂 Que tal uma meta de saúde que sai do papel? 3 passos para começar em janeiro 👇\n\n1️⃣ Consulta de rotina: comece com um clínico geral, que olha a sua saúde como um todo\n2️⃣ Exames do pedido: com o pedido médico, exames com até 50% de desconto*\n3️⃣ Corpo em movimento: a OMS recomenda de 150 a 300 minutos de atividade física por semana para adultos\n\nAtendimento particular de qualidade, com preço justo e sem burocracia: consulta e exames em Londrina, em poucos minutos pelo celular.\n📲 WhatsApp oficial: (43) 98829-7260, ou toque no link da bio\n\nMarque quem vai começar 2027 com você 💪\nConteúdo informativo, não substitui consulta médica.\n*em relação ao preço particular de tabela.\n\n#londrina #londrinando #checkup #medicinapreventiva #saudeebemestar",
       "publicado": {
-        "instagram": null,
-        "facebook": null
+        "instagram": {
+          "ok": false,
+          "erro": "2 tentativas retornaram 'Video is still processing' (Zapier). Pode ter saído mesmo assim — conferir no perfil antes de publicar manualmente.",
+          "quando": "2027-01-01T18:58:00-03:00"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1757307489247398",
+          "quando": "2027-01-01T18:56:00-03:00"
+        }
       }
     }
   ]
